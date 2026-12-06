@@ -1,0 +1,51 @@
+company_name,domain,country,hosting_platform,domain_authority,open_jobs,source_url
+Paypal,paypal.com,France,Cloudflare,80,0,https://developer.paypal.com/braintree/in-person/legacy/reference/paypal-braintree-sub-processors/
+Cloudflare,cloudflare.com,United States,Cloudflare,79,0,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Box,box.com,United States,Cloudflare,75,6,https://web.mktg.box.com/en-ca/legal/subprocessors
+Jotform,jotform.com,United States,Cloudflare,71,0,https://www.jotform.com/subprocessors/
+WP Engine,wpengine.com,United States,Cloudflare,68,0,https://wpengine.com/legal/sub-processor-list
+Workable,workable.com,Nigeria,Cloudflare,65,181,https://www.workable.com/subprocessors
+Ahrefs,ahrefs.com,Singapore,Cloudflare,65,0,https://ahrefs.com/legal/subprocessors-list
+Epic Online Services,epicgames.com,United States,Cloudflare,65,0,https://onlineservices.epicgames.com/services/terms/subprocessors
+Branch,branch.io,United States,Cloudflare,64,0,https://trust.branch.io/subprocessors
+DigitalOcean,digitalocean.com,United States,Cloudflare,64,0,https://www.digitalocean.com/trust/subprocessors
+Anthropic,anthropic.com,United States,Cloudflare,63,0,https://trust.anthropic.com/subprocessors
+LiveRamp UK,liveramp.com,United States,Cloudflare,63,0,https://liveramp.com/uk/legal/gdpr-subprocessors
+SmartRecruiters,smartrecruiters.com,United States,Cloudflare,62,6707,https://cdn.smartrecruiters.com/legal/subprocessors/
+beehiiv,beehiiv.com,United States,Cloudflare,62,1,https://subprocessors.beehiiv.com/sub-processor-list
+Prezi,prezi.com,United States,Cloudflare,62,0,https://prezi.com/legal/subprocessors/
+TaxJar,taxjar.com,United States,Cloudflare,62,0,https://www.taxjar.com/privacy/subprocessors
+Kinsta®,kinsta.com,United States,Cloudflare,61,0,https://kinsta.com/legal/subprocessors/
+Luma,luma.com,United States,Cloudflare,61,0,https://luma.com/subprocessors
+Stability AI,stability.ai,Global,Cloudflare,61,0,https://trust.stability.ai/subprocessors
+Doodle,doodle.com,Germany,Cloudflare,60,13,https://doodle.com/en/data-subprocessors/
+Oktopost,oktopost.com,Israel,Cloudflare,60,0,https://www.oktopost.com/sub-processor-list/
+Thinkific,thinkific.com,United States,Cloudflare,60,0,https://www.thinkific.com/thinkificsubprocessors/
+BrowserStack,browserstack.com,Ireland,Cloudflare,59,0,https://www.browserstack.com/sub-processors
+Crowdcast,crowdcast.io,United States,Cloudflare,59,0,https://www.crowdcast.io/subprocessors
+Donorbox,donorbox.org,United States,Cloudflare,59,0,https://trust.donorbox.org/subprocessors
+Hubstaff,hubstaff.com,United States,Cloudflare,59,0,https://trust.hubstaff.com/subprocessors
+Parallels,parallels.com,United States,Cloudflare,59,0,https://www.parallels.com/about/legal/sub-processors/
+Pega,pega.com,United States,Cloudflare,59,0,https://www.pega.com/subprocessors
+tawk.to,tawk.to,United States,Cloudflare,59,0,https://www.tawk.to/data-protection/sub-processors/
+Lightspeed,lightspeedhq.com,Canada,Cloudflare,58,54,https://www.lightspeedhq.com/legal/subprocessors/
+Supermetrics,supermetrics.com,United States,Cloudflare,58,2,https://supermetrics.com/subprocessors
+Cision GDPR,cision.com,United States,Cloudflare,58,0,https://privacy.cision.com/Sub-Processors
+Common Sense Media,commonsensemedia.org,United States,Cloudflare,58,0,https://www.commonsensemedia.org/about-us/subprocessor-list
+Dashlane,dashlane.com,United States,Cloudflare,58,0,https://www.dashlane.com/privacy/subprocessors
+LeadsBridge,leadsbridge.com,Global,Cloudflare,58,0,https://leadsbridge.com/subprocessors/
+Otter.ai,otter.ai,United States,Cloudflare,58,0,https://otter.ai/subprocessors
+Sellfy,sellfy.com,Global,Cloudflare,58,0,https://sellfy.com/privacy/sub-processors/
+SpaceXSI,x.ai,United States,Cloudflare,58,0,https://x.ai/legal/subprocessor-list
+CookieYes,cookieyes.com,United Kingdom,Cloudflare,57,0,https://www.cookieyes.com/sub-processors-list/
+Expensify,expensify.com,United States,Cloudflare,57,0,https://trust.expensify.com/subprocessors
+Transistor,transistor.fm,United States,Cloudflare,57,0,https://transistor.fm/subprocessors/
+Writesonic,writesonic.com,United States,Cloudflare,57,0,https://writesonic.com/legal/dpa
+You.com,you.com,United States,Cloudflare,57,0,https://trust.you.com/subprocessors
+AfterShip,aftership.com,United States,Cloudflare,56,16,https://www.aftership.com/legal/subprocessors
+chainalysis.com,chainalysis.com,US and EU,Cloudflare,56,0,https://trust.chainalysis.com/subprocessors
+DataCamp,datacamp.com,United States,Cloudflare,56,0,https://trust.datacamp.com/subprocessors
+Getharvest,getharvest.com,Global,Cloudflare,56,0,https://www.getharvest.com/privacy-policy/subprocessors
+ZeroBounce,zerobounce.net,United States,Cloudflare,56,0,https://www.zerobounce.net/docs/about-zerobounce/subprocessors-and-service-providers
+Checkout.com,checkout.com,European Union,Cloudflare,55,0,https://trust.checkout.com/subprocessors
+Elementor,elementor.com,Global,Cloudflare,55,0,https://elementor.com/terms/sub-processors-list/
